@@ -259,3 +259,39 @@
   .hero-photo{width:90%;height:43%;right:5%;bottom:11%}
   .garment-mark{right:32%;bottom:22%;width:68px}
 }
+
+
+/* Transparent, locally hosted hero garments: no white photo canvas or blend-mode dependency. */
+.hero-carousel{background:#3e1129}
+.hero-slide:before{background:linear-gradient(90deg,#3e1129 0%,rgba(62,17,41,.96) 42%,rgba(62,17,41,.22) 100%)!important}
+.hero-photo{background:transparent!important;mix-blend-mode:normal!important;object-fit:contain;object-position:center;right:4%;top:6%;width:49%;height:88%;opacity:1}
+.hero-slide-copy{z-index:3}
+@media(max-width:900px){.hero-photo{right:1%;width:51%;height:84%;top:8%}}
+@media(max-width:600px){
+ .hero-slide:before{background:linear-gradient(180deg,#3e1129 0%,rgba(62,17,41,.98) 36%,rgba(62,17,41,.58) 65%,rgba(62,17,41,.08) 100%)!important}
+ .hero-photo{width:90%;height:48%;right:5%;top:auto;bottom:8%;object-fit:contain;mix-blend-mode:normal!important}
+ .hero-slide-copy{z-index:3}
+}
+.search-toggle{border:0;background:none;color:var(--plum);cursor:pointer;padding:5px;display:grid;place-items:center}
+.search-toggle svg{width:17px;height:17px}
+.header-search{position:sticky;top:88px;z-index:19;background:var(--paper);padding:18px 6.2%;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px;box-shadow:0 10px 20px rgba(38,21,30,.06)}
+.header-search[hidden]{display:none}
+.header-search label{font-size:8px;letter-spacing:.16em;font-weight:700;color:var(--gold);white-space:nowrap}
+.header-search input{flex:1;min-width:0;border:0;border-bottom:1px solid var(--line);background:transparent;padding:12px 2px;color:var(--plum);outline:none;font:16px 'Playfair Display'}
+.header-search button{border:0;background:none;color:var(--plum);cursor:pointer}
+.collection-status{font-size:9px;letter-spacing:.12em;color:#806d6d;margin:-5px 0 18px}
+.empty-results{grid-column:1/-1;padding:55px 15px;text-align:center;color:#806d6d;font:20px 'Playfair Display'}
+.continue-shopping{border:0;background:none;color:var(--gold);font-size:8px;letter-spacing:.13em;font-weight:700;padding:0 0 17px;cursor:pointer}
+.size-guide-note{margin-top:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;color:var(--plum)}
+.size-guide-note summary{font-size:8px;letter-spacing:.14em;font-weight:700;cursor:pointer;list-style:none}
+.size-guide-note summary::-webkit-details-marker{display:none}
+.size-guide-note p{font-size:11px;line-height:1.65;color:#806d6d}
+.modal-info .button{position:sticky;bottom:0;z-index:2;box-shadow:0 -10px 18px rgba(251,248,243,.9)}
+@media(max-width:600px){
+ .header-search{top:64px;padding:13px 5%;gap:10px;flex-wrap:wrap}
+ .header-search label{width:100%}
+ .header-search input{font-size:15px}
+ .search-toggle{padding:4px}
+ .collection-status{margin-top:-2px}
+ .modal-info .button{width:100%;justify-content:center}
+}
