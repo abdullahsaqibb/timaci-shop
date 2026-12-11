@@ -19,3 +19,90 @@
 .hero-arrow{width:38px;height:38px;border:1px solid #ffffff66;border-radius:50%;background:transparent;color:#fff;cursor:pointer;font-size:18px}
 .hero-count{font-size:9px;letter-spacing:.15em;color:#d8c4c6}
 @media(max-width:600px){.hero{height:760px;min-height:760px}.hero-slide{display:block;padding:70px 8%}.hero-slide:before{background:linear-gradient(180deg,#3e1129 0%,#3e1129ee 38%,#3e112966 100%)}.hero-photo{width:100%;height:72%;top:auto;bottom:0;object-position:center 25%}.hero-slide-copy{margin-top:10px}.hero-slide-copy h1{font-size:55px}.hero-controls{left:8%;right:8%;bottom:28px}}
+
+/* Responsive polish + TIMACI branded garment marks */
+.garment-mark{position:absolute;z-index:2;right:17%;top:43%;width:clamp(88px,11vw,142px);height:auto;filter:drop-shadow(0 1px 1px rgba(0,0,0,.18));pointer-events:none}
+@media(max-width:900px){
+ .site-header{padding-left:5%;padding-right:5%}
+ .site-header nav{gap:22px}
+ .header-actions{gap:12px}
+ .hero-slide{padding-left:7%;padding-right:7%}
+ .hero-slide-copy{max-width:46%}
+ .hero-slide-copy h1{font-size:clamp(44px,6vw,62px)}
+ .hero-photo{width:61%;object-position:center center}
+ .garment-mark{right:16%;top:43%;width:clamp(82px,13vw,118px)}
+}
+@media(max-width:600px){
+ .announcement{font-size:8px;letter-spacing:.08em;padding:8px 10px}
+ .site-header{height:64px;padding:0 4%;display:grid;grid-template-columns:38px 1fr 64px;gap:5px}
+ .wordmark{font-size:23px;justify-self:center}
+ .wordmark small{font-size:6px;margin-top:6px}
+ .menu-toggle{font-size:20px;padding:5px}
+ .site-header nav{top:64px;left:0;right:0;padding:22px 7%;box-shadow:0 12px 18px rgba(38,21,30,.08)}
+ .bag-btn{font-size:9px;white-space:nowrap;padding:6px 0}
+ .bag-btn span{width:19px;height:19px;margin-left:3px}
+ .hero{height:700px;min-height:700px;overflow:hidden}
+ .hero-carousel{height:100%;min-height:700px}
+ .hero-slide{padding:36px 7% 82px;display:block}
+ .hero-slide:before{background:linear-gradient(180deg,#3e1129 0%,#3e1129 38%,rgba(62,17,41,.65) 67%,rgba(62,17,41,.16) 100%)}
+ .hero-slide-copy{max-width:100%;margin:0;position:relative;z-index:3}
+ .hero-slide-copy .eyebrow{font-size:8px;margin-bottom:13px}
+ .hero-slide-copy h1{font-size:clamp(42px,11vw,54px);line-height:1.02;margin:12px 0}
+ .hero-slide-copy p{font-size:12px;line-height:1.6;max-width:290px;margin:15px 0 18px}
+ .hero-slide-copy .button{padding:14px 16px;gap:22px}
+ .hero-slide-copy .hero-note{margin-top:16px;font-size:7px}
+ .hero-photo{width:100%;height:59%;right:0;top:auto;bottom:0;object-fit:contain;object-position:center bottom;opacity:1}
+ .garment-mark{right:34%;top:auto;bottom:21%;width:92px;max-width:25vw;z-index:3}
+ .hero-controls{left:7%;right:7%;bottom:17px;z-index:5;gap:10px}
+ .hero-dot{width:15px}
+ .hero-dot.active{width:27px}
+ .hero-arrows{gap:6px}
+ .hero-arrow{width:32px;height:32px}
+ .hero-count{font-size:8px;white-space:nowrap}
+ .section-pad{padding:62px 6%}
+ .intro-grid{gap:22px;margin-top:28px}
+ .intro h2,.shop h2,.manifesto h2{font-size:clamp(39px,10vw,48px)}
+ .shop-head>p{font-size:14px}
+ .filters{margin:30px 0 18px}
+ .filter-tabs{gap:18px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+ .filter-tabs::-webkit-scrollbar{display:none}
+ .sort-label{margin-top:8px}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px}
+ .product-visual{height:clamp(175px,57vw,245px)}
+ .product-meta{gap:4px;padding-top:10px}
+ .product-meta h3{font-size:15px;line-height:1.2}
+ .product-meta p{font-size:9px;line-height:1.4}
+ .price{font-size:10px}
+ .quick-view{left:7px;right:7px;bottom:7px;padding:10px 5px;font-size:8px}
+ .manifesto{padding:65px 7%;gap:25px}
+ .manifesto h2{margin-top:28px}
+ .manifesto-right{padding:0 0 12px 8px}
+ .big-quote{font-size:90px}
+ .manifesto-right p{font-size:19px}
+ .newsletter{padding:60px 7%}
+ .newsletter h2{font-size:40px}
+ footer{padding:32px 7%;grid-template-columns:1fr;gap:20px}
+ .footer-links{justify-content:flex-start;gap:20px}
+ footer p{margin:0}
+ .cart-drawer{padding:22px 18px}
+ .modal{width:94vw;padding:18px;max-height:88dvh}
+ .modal-layout{gap:20px}
+ .modal-visual{height:min(58vw,270px)}
+ .modal-info h3{font-size:27px}
+ .toast{bottom:16px;width:max-content;max-width:90vw;text-align:center}
+}
+@media(max-width:380px){
+ .hero{height:680px;min-height:680px}
+ .hero-carousel{min-height:680px}
+ .hero-slide{padding-top:30px}
+ .hero-slide-copy h1{font-size:41px}
+ .hero-slide-copy p{max-width:255px}
+ .hero-photo{height:56%}
+ .garment-mark{width:76px;right:33%;bottom:20%}
+ .product-visual{height:175px}
+ .product-meta h3{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-slide,.hero-photo,.hero-dot{transition:none!important}
+ .ticker div{animation:none}
+}
