@@ -106,3 +106,70 @@
  .hero-slide,.hero-photo,.hero-dot{transition:none!important}
  .ticker div{animation:none}
 }
+
+/* TIMACI development storefront system */
+:root{--ease-out:cubic-bezier(.2,.75,.25,1)}
+[data-lucide]{width:17px;height:17px;stroke-width:1.7;vertical-align:middle}
+.menu-toggle{display:none;align-items:center;justify-content:center}
+.bag-btn{display:inline-flex;align-items:center;gap:9px}
+.bag-btn [data-lucide]{width:16px;height:16px}
+.close{display:grid;place-items:center;width:38px;height:38px}
+.craft{background:var(--paper);padding-top:90px;padding-bottom:100px}
+.craft-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:35px}
+.craft-card{min-height:255px;padding:28px;background:#eee5da;position:relative;display:flex;flex-direction:column;align-items:flex-start;transition:transform .45s var(--ease-out),background .3s}
+.craft-card:hover{transform:translateY(-7px)}
+.craft-card-dark{background:var(--plum);color:var(--cream)}
+.craft-card>span{font-size:9px;letter-spacing:.18em;opacity:.65}
+.craft-card [data-lucide]{width:25px;height:25px;margin-top:30px;color:var(--gold)}
+.craft-card h3{font:26px 'Playfair Display';margin:17px 0 8px}
+.craft-card p{font-size:12px;line-height:1.7;max-width:260px;opacity:.78;margin:0}
+.lookbook{min-height:540px;background:#e8ded2;display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden}
+.lookbook-copy{padding:90px 12%}
+.lookbook-copy h2,.fit-note h2,.faq h2{font:500 clamp(45px,5.5vw,72px)/1 'Playfair Display';color:var(--plum);letter-spacing:-.04em;margin:28px 0}
+.lookbook-copy h2 em,.fit-note h2 em,.faq h2 em{color:var(--gold)}
+.lookbook-copy p,.fit-note>p{font:18px/1.65 'Playfair Display';color:#6f5b5c;max-width:420px}
+.lookbook-art{height:100%;min-height:540px;background:var(--plum);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--cream);position:relative}
+.lookbook-art:before,.lookbook-art:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #ffffff35;border-radius:50%;animation:slowOrbit 24s linear infinite}
+.lookbook-art:after{width:250px;height:250px;animation-direction:reverse}
+.lookbook-word{font:clamp(48px,8vw,100px) 'Playfair Display';letter-spacing:.12em;z-index:1}
+.lookbook-art>span{font-size:9px;letter-spacing:.35em;margin-top:16px;z-index:1}
+.fit-note{padding:95px 10%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10%;background:#fbf8f3}
+.fit-note h2{margin-bottom:0}
+.faq{background:#f0e8de}
+.faq h2{margin:24px 0 42px}
+.faq-list{border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line);padding:21px 0}
+.faq-list summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px;font:21px 'Playfair Display';color:var(--plum);cursor:pointer}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list details[open] summary [data-lucide]{transform:rotate(45deg)}
+.faq-list details p{font-size:13px;line-height:1.7;color:#806d6d;max-width:680px}
+.product-card{animation:riseIn .65s var(--ease-out) both}
+.product-card:nth-child(2){animation-delay:.06s}.product-card:nth-child(3){animation-delay:.12s}.product-card:nth-child(4){animation-delay:.18s}
+.product-visual{transition:background .4s}
+.product-visual svg{filter:drop-shadow(0 16px 15px #26151e20)}
+.button,.filter,.hero-arrow,.hero-dot,.bag-btn,.text-link{transition:all .25s var(--ease-out)}
+.button:hover{transform:translateY(-2px);box-shadow:0 9px 22px #26151e18}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@keyframes riseIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slowOrbit{to{transform:rotate(360deg)}}
+@media(max-width:900px){.craft,.fit-note{padding-left:7%;padding-right:7%}.lookbook-copy{padding:70px 8%}.lookbook-art{min-height:450px}}
+@media(max-width:600px){
+ .menu-toggle{display:flex}
+ .site-header nav{display:flex;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+ .site-header nav.open{visibility:visible;opacity:1;transform:translateY(0)}
+ .hero-slide-copy{max-width:100%}
+ .craft{padding:65px 6%}
+ .craft-grid{grid-template-columns:1fr;gap:10px}
+ .craft-card{min-height:205px;padding:23px}
+ .craft-card [data-lucide]{margin-top:20px}
+ .lookbook{grid-template-columns:1fr}
+ .lookbook-copy{padding:65px 7%}
+ .lookbook-art{min-height:330px}
+ .lookbook-art:before{width:260px;height:260px}.lookbook-art:after{width:190px;height:190px}
+ .fit-note{padding:65px 7%;grid-template-columns:1fr;gap:15px}
+ .fit-note>p{font-size:16px;margin-top:0}
+ .faq{padding:65px 7%}
+ .faq-list summary{font-size:18px}
+ .newsletter{gap:15px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
