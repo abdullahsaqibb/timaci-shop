@@ -10,6 +10,7 @@ const $ = (selector) => document.querySelector(selector);
 const money = (amount) => 'R ' + amount.toFixed(2);
 let cart = loadCart();
 let activeFilter = 'all';
+let activeQuery = '';
 let selectedSize = 'M';
 let selectedProduct = null;
 
@@ -43,12 +44,13 @@ function hoodie(product) {
 function renderProducts() {
   const grid = $('#productGrid');
   if (!grid) return;
-  const list = products.filter(product => activeFilter === 'all' || product.category === activeFilter);
+  const list = products.filter(product => (activeFilter === 'all' || product.category === activeFilter) && (!activeQuery || [product.name, product.sub, product.desc, product.color].join(' ').toLowerCase().includes(activeQuery.toLowerCase())));
   const sort = $('#sort')?.value || 'featured';
   if (sort === 'low') list.sort((a, b) => a.price - b.price);
   if (sort === 'high') list.sort((a, b) => b.price - a.price);
 
-  grid.innerHTML = list.map(product => `
+  $('#collectionStatus').textContent = `${list.length} ${list.length === 1 ? 'piece' : 'pieces'}${activeQuery ? ` matching “${activeQuery}”` : ''}`;
+  grid.innerHTML = list.length ? list.map(product => `
     <article class="product-card" data-id="${product.id}" tabindex="0" role="button" aria-label="View ${product.name}">
       <div class="product-visual" style="background:${product.hex}25">
         ${hoodie(product)}
@@ -59,7 +61,7 @@ function renderProducts() {
         <div><h3>${product.name}</h3><p>${product.sub}</p></div>
         <span class="price">${money(product.price)}</span>
       </div>
-    </article>`).join('');
+    </article>`).join('') : '<p class="empty-results">No pieces match that search. Try another word or clear your search.</p>';
 }
 
 function showProduct(id) {
@@ -74,7 +76,7 @@ function showProduct(id) {
         <h3>${selectedProduct.name}</h3>
         <strong>${money(selectedProduct.price)}</strong>
         <p>${selectedProduct.desc}</p>
-        <p class="product-spec-note">Garment measurements, fabric composition and care details will be published once verified.</p>
+        <details class="size-guide-note"><summary>SIZE & FIT INFORMATION</summary><p>Sizes are shown as a preview only. Verified garment measurements, fit guidance and fabric details are still being confirmed. We will publish the full size guide before orders open.</p></details>
         <div class="option-label">SELECT A PREVIEW SIZE</div>
         <div class="size-options">${['XS','S','M','L','XL','XXL'].map(size =>
           `<button class="size-option ${size === selectedSize ? 'selected' : ''}" data-size="${size}" type="button">${size}</button>`
@@ -182,6 +184,12 @@ document.querySelectorAll('.filter').forEach(button => {
 });
 $('#sort').onchange = renderProducts;
 $('#bagOpen').onclick = openCart;
+$('#continueShopping').onclick = closeCart;
+const searchToggle = $('#searchToggle'), searchPanel = $('#headerSearch'), searchInput = $('#productSearch');
+searchToggle.onclick = () => { const opening = searchPanel.hidden; searchPanel.hidden = !opening; searchToggle.setAttribute('aria-expanded', String(opening)); if (opening) searchInput.focus(); else { activeQuery=''; searchInput.value=''; renderProducts(); } };
+$('#searchClose').onclick = () => { searchPanel.hidden=true; searchToggle.setAttribute('aria-expanded','false'); activeQuery=''; searchInput.value=''; renderProducts(); searchToggle.focus(); };
+searchInput.addEventListener('input', () => { activeQuery=searchInput.value.trim(); renderProducts(); });
+document.addEventListener('keydown', event => { if (event.key==='Escape' && !searchPanel.hidden) { searchPanel.hidden=true; searchToggle.setAttribute('aria-expanded','false'); } });
 $('#bagClose').onclick = closeCart;
 $('#overlay').onclick = () => { closeCart(); closeModal(); };
 $('#modalClose').onclick = closeModal;
