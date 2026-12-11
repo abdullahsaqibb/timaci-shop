@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" role="img" aria-label="TIMACI cream hoodie">
+ <defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff6e7"/><stop offset=".38" stop-color="#e8ddca"/><stop offset="1" stop-color="#b8a78d"/></linearGradient><filter id="s" x="-30%" y="-20%" width="160%" height="160%"><feGaussianBlur stdDeviation="15"/></filter></defs>
+ <ellipse cx="320" cy="640" rx="205" ry="25" fill="#140810" opacity=".24" filter="url(#s)"/>
+ <path d="M225 105Q320 52 415 105L500 154Q534 173 548 225L610 540Q616 568 589 578L490 610 455 365 455 640Q320 668 185 640L185 365 150 610 51 578Q24 568 30 540L92 225Q106 173 140 154Z" fill="url(#f)" stroke="#fff6e7" stroke-opacity=".55" stroke-width="3"/>
+ <path d="M225 105Q320 38 415 105L397 202Q320 255 243 202Z" fill="#b8a78d" stroke="#fff6e7" stroke-opacity=".65" stroke-width="4"/><path d="M243 202Q320 253 397 202" fill="none" stroke="#fff6e7" stroke-opacity=".6" stroke-width="4"/>
+ <path d="M270 190L264 265M370 190L376 265" stroke="#54243b" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/><path d="M185 495Q320 520 455 495L455 580Q320 605 185 580Z" fill="#b8a78d" opacity=".25"/>
+ <path d="M185 365L150 610M455 365L490 610" stroke="#fff6e7" stroke-opacity=".3" stroke-width="3"/><path d="M185 640Q320 668 455 640" fill="none" stroke="#fff6e7" stroke-opacity=".45" stroke-width="4"/>
+ <text x="320" y="350" text-anchor="middle" fill="#54243b" font-family="Georgia,serif" font-size="19" letter-spacing="2.8">I SAID ONE BITE.</text>
+ </svg>
