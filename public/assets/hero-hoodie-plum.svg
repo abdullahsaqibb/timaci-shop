@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" role="img" aria-label="Skip the Kiskii Questions">
+ <defs>
+  <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9788a"/><stop offset=".38" stop-color="#54243b"/><stop offset="1" stop-color="#321323"/></linearGradient>
+  <linearGradient id="sleeve" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54243b"/><stop offset="1" stop-color="#321323"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%"><feGaussianBlur stdDeviation="15"/></filter>
+ </defs>
+ <ellipse cx="320" cy="640" rx="205" ry="25" fill="#140810" opacity=".24" filter="url(#shadow)"/>
+ <path d="M225 105 Q320 52 415 105 L500 154 Q534 173 548 225 L610 540 Q616 568 589 578 L490 610 455 365 455 640 Q320 668 185 640 L185 365 150 610 51 578 Q24 568 30 540 L92 225 Q106 173 140 154Z" fill="url(#fabric)" stroke="#a9788a" stroke-opacity=".55" stroke-width="3"/>
+ <path d="M225 105 Q320 38 415 105 L397 202 Q320 255 243 202Z" fill="#321323" stroke="#a9788a" stroke-opacity=".65" stroke-width="4"/>
+ <path d="M243 202 Q320 253 397 202" fill="none" stroke="#a9788a" stroke-opacity=".6" stroke-width="4"/>
+ <path d="M270 190 L264 265 M370 190 L376 265" stroke="#f5efe6" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+ <path d="M185 495 Q320 520 455 495 L455 580 Q320 605 185 580Z" fill="#321323" opacity=".25"/>
+ <path d="M185 365 L150 610 M455 365 L490 610" stroke="#a9788a" stroke-opacity=".3" stroke-width="3"/>
+ <path d="M185 640 Q320 668 455 640" fill="none" stroke="#a9788a" stroke-opacity=".45" stroke-width="4"/>
+ <text x="320" y="350" text-anchor="middle" fill="#f5efe6" font-family="Georgia,serif" font-size="24" letter-spacing="2.8">SKIP THE KISKII</text>
+ <text x="320" y="382" text-anchor="middle" fill="#f5efe6" font-family="Arial,sans-serif" font-size="12" letter-spacing="5">QUESTIONS</text>
+ </svg>
