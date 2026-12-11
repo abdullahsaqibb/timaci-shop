@@ -173,3 +173,9 @@
  .newsletter{gap:15px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+
+/* Carousel cleanup: remove the dark gradient/shadow overlay over featured imagery */
+.hero-slide:before{background:transparent!important;}
+.hero-photo{opacity:1;}
+@media(max-width:600px){.hero-slide:before{background:transparent!important;}}
