@@ -203,3 +203,59 @@
  .modal-info{min-width:0}
  .size-options{flex-wrap:wrap}
 }
+
+
+/* Hero carousel: blend light photo backdrops into the plum canvas and give imagery more breathing room. */
+.hero-slide{
+  padding:6.5% 9%;
+}
+.hero-slide-copy{
+  max-width:460px;
+  padding-right:22px;
+}
+.hero-photo{
+  right:5%;
+  top:8%;
+  width:47%;
+  height:84%;
+  object-fit:contain;
+  object-position:center;
+  opacity:1;
+  mix-blend-mode:multiply;
+}
+.garment-mark{
+  right:18%;
+  top:43%;
+  width:clamp(78px,9vw,116px);
+}
+@media(max-width:900px){
+  .hero-slide{padding:6% 7%}
+  .hero-slide-copy{max-width:48%;padding-right:12px}
+  .hero-photo{right:3%;width:49%;height:80%;top:10%}
+  .garment-mark{right:15%;top:43%;width:clamp(72px,11vw,98px)}
+}
+@media(max-width:600px){
+  .hero-slide{padding:34px 7% 78px}
+  .hero-slide-copy{max-width:100%;padding-right:0}
+  .hero-slide-copy h1{font-size:clamp(39px,10vw,50px);margin:12px 0}
+  .hero-slide-copy p{max-width:275px;margin:12px 0 14px}
+  .hero-slide-copy .hero-note{margin-top:12px}
+  .hero-photo{
+    width:88%;
+    height:46%;
+    right:6%;
+    top:auto;
+    bottom:10%;
+    object-fit:contain;
+    object-position:center bottom;
+    mix-blend-mode:multiply;
+  }
+  .garment-mark{right:33%;top:auto;bottom:22%;width:76px;max-width:22vw}
+  .hero-controls{left:7%;right:7%;bottom:14px}
+}
+@media(max-width:380px){
+  .hero-slide{padding:28px 6% 74px}
+  .hero-slide-copy h1{font-size:38px}
+  .hero-photo{width:90%;height:43%;right:5%;bottom:11%}
+  .garment-mark{right:32%;bottom:22%;width:68px}
+}
